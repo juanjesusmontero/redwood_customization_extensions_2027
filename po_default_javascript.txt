@@ -21,6 +21,10 @@ define([], () => {
     
   };
 
+  PageModule.prototype.reload_page = function () {
+    location.reload();
+  };
+
   return PageModule;
 
 });
