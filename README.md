@@ -17,6 +17,5 @@
 | 29 | scm_sales_order_rules.zip, scm_ship_date_warning_1.txt, scm_ship_date_warning_2.txt |
 | 35 | hcm_positions_copy_field_to_dff_v1.zip |
 | 36 | VB_REDWOOD_COOKBOOK_2026_hcm_self_service_name_disabled.zip |
-| 41 | XX_DEMO_PAGE_WIDTH-1.0.zip, XX_DEMO_PAGE_WIDTH_AFTER-1.0.zip |
 
 One zip holds the whole workspace, so it can contain the work of several chapters. Test rules are meant to be set to Inactive.
